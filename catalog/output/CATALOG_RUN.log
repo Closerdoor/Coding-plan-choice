@@ -1,41 +1,53 @@
-2026-11-30 13:19:08,725Z INFO Starting catalog update mode=auto vendors=['cursor', 'github-copilot', 'trae-intl', 'tencent-cloud-coding-plan', 'volcengine-coding-plan', 'aliyun-bailian-coding-plan', 'baidu-qianfan-coding-plan', 'infini-ai-coding-plan', 'openai-chatgpt', 'claude-code', 'glm-coding-plan', 'minimax-token-plan', 'kimi-ai', 'xiaomi-mimo-token-plan']
-2026-11-30 13:19:08,999Z INFO Preflight ok for cursor in 273ms
-2026-11-30 13:19:09,151Z INFO Preflight ok for github-copilot in 151ms
-2026-11-30 13:19:09,433Z INFO Preflight ok for trae-intl in 281ms
-2026-11-30 13:19:10,313Z INFO Preflight ok for tencent-cloud-coding-plan in 880ms
-2026-11-30 13:19:12,308Z INFO Preflight ok for volcengine-coding-plan in 1994ms
-2026-11-30 13:19:13,825Z INFO Preflight ok for aliyun-bailian-coding-plan in 1517ms
-2026-11-30 13:19:16,622Z INFO Preflight ok for baidu-qianfan-coding-plan in 2796ms
-2026-11-30 13:19:18,800Z INFO Preflight ok for infini-ai-coding-plan in 2177ms
-2026-11-30 13:19:18,907Z INFO Preflight ok for openai-chatgpt in 106ms
-2026-11-30 13:19:19,117Z INFO Preflight ok for claude-code in 209ms
-2026-11-30 13:19:20,324Z INFO Preflight ok for glm-coding-plan in 1207ms
-2026-11-30 13:19:22,772Z INFO Preflight ok for minimax-token-plan in 2447ms
-2026-11-30 13:19:23,540Z INFO Preflight ok for kimi-ai in 767ms
-2026-11-30 13:19:25,025Z INFO Preflight ok for xiaomi-mimo-token-plan in 1485ms
-2026-11-30 13:19:25,026Z INFO Preflight finished with 0 warnings
-2026-11-30 13:19:25,026Z INFO Fetching vendor cursor
-2026-11-30 13:19:25,991Z ERROR Fetch failed for vendor cursor in 964ms
+2026-12-07 13:01:11,761Z INFO Starting catalog update mode=auto vendors=['cursor', 'github-copilot', 'trae-intl', 'tencent-cloud-coding-plan', 'volcengine-coding-plan', 'aliyun-bailian-coding-plan', 'baidu-qianfan-coding-plan', 'infini-ai-coding-plan', 'openai-chatgpt', 'claude-code', 'glm-coding-plan', 'minimax-token-plan', 'kimi-ai', 'xiaomi-mimo-token-plan']
+2026-12-07 13:01:11,989Z INFO Preflight ok for cursor in 228ms
+2026-12-07 13:01:12,136Z INFO Preflight ok for github-copilot in 146ms
+2026-12-07 13:01:12,394Z INFO Preflight ok for trae-intl in 258ms
+2026-12-07 13:01:13,075Z INFO Preflight ok for tencent-cloud-coding-plan in 680ms
+2026-12-07 13:01:14,368Z INFO Preflight ok for volcengine-coding-plan in 1293ms
+2026-12-07 13:01:15,501Z INFO Preflight ok for aliyun-bailian-coding-plan in 1132ms
+2026-12-07 13:01:16,925Z INFO Preflight ok for baidu-qianfan-coding-plan in 1423ms
+2026-12-07 13:01:19,515Z INFO Preflight ok for infini-ai-coding-plan in 2589ms
+2026-12-07 13:01:19,586Z INFO Preflight ok for openai-chatgpt in 71ms
+2026-12-07 13:01:19,723Z INFO Preflight ok for claude-code in 137ms
+2026-12-07 13:01:21,000Z INFO Preflight ok for glm-coding-plan in 1276ms
+2026-12-07 13:01:23,407Z INFO Preflight ok for minimax-token-plan in 2406ms
+2026-12-07 13:01:24,184Z INFO Preflight ok for kimi-ai in 777ms
+2026-12-07 13:01:25,867Z INFO Preflight ok for xiaomi-mimo-token-plan in 1682ms
+2026-12-07 13:01:25,868Z INFO Preflight finished with 0 warnings
+2026-12-07 13:01:25,868Z INFO Fetching vendor cursor
+2026-12-07 13:01:25,982Z ERROR Fetch failed for vendor cursor in 113ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
-  File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/cursor.py", line 182, in fetch
-    "price": _extract_price(pricing_text, package_name),
-  File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/cursor.py", line 114, in _extract_price
-    raise ValueError(f"failed to extract Cursor price for {package_name}")
-ValueError: failed to extract Cursor price for Pro
-2026-11-30 13:19:25,992Z INFO Fetching vendor github-copilot
-2026-11-30 13:19:25,993Z INFO Fetched vendor github-copilot successfully in 1ms
-2026-11-30 13:19:25,993Z INFO Fetching vendor trae-intl
-2026-11-30 13:19:30,675Z ERROR Fetch failed for vendor trae-intl in 4681ms
+  File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/cursor.py", line 164, in fetch
+    pricing_text = _html_to_text(_http_get(official_url))
+  File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/cursor.py", line 84, in _http_get
+    with urllib.request.urlopen(req, timeout=timeout_s) as response:
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 525, in open
+    response = meth(req, response)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 634, in http_response
+    response = self.parent.error(
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 563, in error
+    return self._call_chain(*args)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 308: Permanent Redirect
+2026-12-07 13:01:25,983Z INFO Fetching vendor github-copilot
+2026-12-07 13:01:25,984Z INFO Fetched vendor github-copilot successfully in 1ms
+2026-12-07 13:01:25,984Z INFO Fetching vendor trae-intl
+2026-12-07 13:01:30,670Z ERROR Fetch failed for vendor trae-intl in 4685ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/trae_intl.py", line 120, in fetch
     raise ValueError("failed to confirm TRAE pricing page")
 ValueError: failed to confirm TRAE pricing page
-2026-11-30 13:19:30,676Z INFO Fetching vendor tencent-cloud-coding-plan
-2026-11-30 13:19:31,989Z ERROR Fetch failed for vendor tencent-cloud-coding-plan in 1313ms
+2026-12-07 13:01:30,671Z INFO Fetching vendor tencent-cloud-coding-plan
+2026-12-07 13:01:31,942Z ERROR Fetch failed for vendor tencent-cloud-coding-plan in 1270ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -66,8 +78,8 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 643, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 404: Not Found
-2026-11-30 13:19:31,991Z INFO Fetching vendor volcengine-coding-plan
-2026-11-30 13:19:39,423Z ERROR Fetch failed for vendor volcengine-coding-plan in 7431ms
+2026-12-07 13:01:31,943Z INFO Fetching vendor volcengine-coding-plan
+2026-12-07 13:01:39,506Z ERROR Fetch failed for vendor volcengine-coding-plan in 7562ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -76,8 +88,8 @@ Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/volcengine_coding_plan.py", line 66, in _extract_bundle_url
     raise ValueError("failed to locate Volcengine coding plan bundle URL")
 ValueError: failed to locate Volcengine coding plan bundle URL
-2026-11-30 13:19:39,423Z INFO Fetching vendor aliyun-bailian-coding-plan
-2026-11-30 13:19:47,679Z ERROR Fetch failed for vendor aliyun-bailian-coding-plan in 8255ms
+2026-12-07 13:01:39,506Z INFO Fetching vendor aliyun-bailian-coding-plan
+2026-12-07 13:01:47,034Z ERROR Fetch failed for vendor aliyun-bailian-coding-plan in 7527ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -86,8 +98,8 @@ Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/aliyun_bailian_coding_plan.py", line 139, in _validate_access_method
     raise ValueError("failed to confirm Aliyun Coding Plan access method")
 ValueError: failed to confirm Aliyun Coding Plan access method
-2026-11-30 13:19:47,679Z INFO Fetching vendor baidu-qianfan-coding-plan
-2026-11-30 13:19:51,158Z ERROR Fetch failed for vendor baidu-qianfan-coding-plan in 3479ms
+2026-12-07 13:01:47,035Z INFO Fetching vendor baidu-qianfan-coding-plan
+2026-12-07 13:01:51,978Z ERROR Fetch failed for vendor baidu-qianfan-coding-plan in 4943ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -96,8 +108,8 @@ Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/baidu_qianfan_coding_plan.py", line 97, in _extract_discounts
     raise ValueError("failed to locate Baidu discount list content")
 ValueError: failed to locate Baidu discount list content
-2026-11-30 13:19:51,159Z INFO Fetching vendor infini-ai-coding-plan
-2026-11-30 13:19:52,123Z ERROR Fetch failed for vendor infini-ai-coding-plan in 964ms
+2026-12-07 13:01:51,979Z INFO Fetching vendor infini-ai-coding-plan
+2026-12-07 13:01:52,785Z ERROR Fetch failed for vendor infini-ai-coding-plan in 806ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -118,10 +130,10 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 643, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 404: Not Found
-2026-11-30 13:19:52,125Z INFO Fetching vendor openai-chatgpt
-2026-11-30 13:19:52,126Z INFO Fetched vendor openai-chatgpt successfully in 1ms
-2026-11-30 13:19:52,126Z INFO Fetching vendor claude-code
-2026-11-30 13:19:55,840Z ERROR Fetch failed for vendor claude-code in 3713ms
+2026-12-07 13:01:52,787Z INFO Fetching vendor openai-chatgpt
+2026-12-07 13:01:52,788Z INFO Fetched vendor openai-chatgpt successfully in 1ms
+2026-12-07 13:01:52,788Z INFO Fetching vendor claude-code
+2026-12-07 13:01:56,495Z ERROR Fetch failed for vendor claude-code in 3706ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -142,8 +154,8 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 643, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 308: Permanent Redirect
-2026-11-30 13:19:55,841Z INFO Fetching vendor glm-coding-plan
-2026-11-30 13:19:58,136Z ERROR Fetch failed for vendor glm-coding-plan in 2295ms
+2026-12-07 13:01:56,495Z INFO Fetching vendor glm-coding-plan
+2026-12-07 13:01:58,455Z ERROR Fetch failed for vendor glm-coding-plan in 1959ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -154,8 +166,8 @@ Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/glm_coding_plan.py", line 83, in _extract_runtime_url
     raise ValueError("failed to locate GLM runtime script")
 ValueError: failed to locate GLM runtime script
-2026-11-30 13:19:58,137Z INFO Fetching vendor minimax-token-plan
-2026-11-30 13:20:14,178Z ERROR Fetch failed for vendor minimax-token-plan in 16041ms
+2026-12-07 13:01:58,455Z INFO Fetching vendor minimax-token-plan
+2026-12-07 13:02:18,973Z ERROR Fetch failed for vendor minimax-token-plan in 20518ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -186,16 +198,16 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 643, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 308: Permanent Redirect
-2026-11-30 13:20:14,179Z INFO Fetching vendor kimi-ai
-2026-11-30 13:20:17,526Z ERROR Fetch failed for vendor kimi-ai in 3346ms
+2026-12-07 13:02:18,975Z INFO Fetching vendor kimi-ai
+2026-12-07 13:02:21,930Z ERROR Fetch failed for vendor kimi-ai in 2955ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/sources/kimi_ai.py", line 157, in fetch
     raise ValueError("failed to confirm Kimi membership page")
 ValueError: failed to confirm Kimi membership page
-2026-11-30 13:20:17,526Z INFO Fetching vendor xiaomi-mimo-token-plan
-2026-11-30 13:20:18,308Z ERROR Fetch failed for vendor xiaomi-mimo-token-plan in 781ms
+2026-12-07 13:02:21,930Z INFO Fetching vendor xiaomi-mimo-token-plan
+2026-12-07 13:02:22,760Z ERROR Fetch failed for vendor xiaomi-mimo-token-plan in 829ms
 Traceback (most recent call last):
   File "/home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/update.py", line 421, in main
     fetched = module.fetch(config)
@@ -216,9 +228,9 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.10.22/x64/lib/python3.10/urllib/request.py", line 643, in http_error_default
     raise HTTPError(req.full_url, code, msg, hdrs, fp)
 urllib.error.HTTPError: HTTP Error 404: Not Found
-2026-11-30 13:20:18,314Z INFO Wrote preflight report to /home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/output/CATALOG_PREFLIGHT.json
-2026-11-30 13:20:18,314Z INFO Wrote catalog data to /home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/output/CATALOG_DATA.json
-2026-11-30 13:20:18,314Z INFO Wrote catalog markdown to /home/runner/work/Coding-plan-choice/Coding-plan-choice/README.md
-2026-11-30 13:20:18,314Z INFO Finished catalog update with 0 preflight warnings
-2026-11-30 13:20:18,314Z INFO Finished catalog update with 12 fetch warnings
-2026-11-30 13:20:18,314Z INFO Total catalog update duration: 69590ms
+2026-12-07 13:02:22,767Z INFO Wrote preflight report to /home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/output/CATALOG_PREFLIGHT.json
+2026-12-07 13:02:22,767Z INFO Wrote catalog data to /home/runner/work/Coding-plan-choice/Coding-plan-choice/catalog/output/CATALOG_DATA.json
+2026-12-07 13:02:22,767Z INFO Wrote catalog markdown to /home/runner/work/Coding-plan-choice/Coding-plan-choice/README.md
+2026-12-07 13:02:22,767Z INFO Finished catalog update with 0 preflight warnings
+2026-12-07 13:02:22,767Z INFO Finished catalog update with 12 fetch warnings
+2026-12-07 13:02:22,767Z INFO Total catalog update duration: 71007ms
